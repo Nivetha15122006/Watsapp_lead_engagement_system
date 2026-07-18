@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Lead Engagement & Scoring",
+  "description": "An AI-powered WhatsApp lead engagement and scoring platform that uses the Gemini API to analyze conversations, calculate warming scores, track conversion trajectories, and automate intelligent qualifying answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

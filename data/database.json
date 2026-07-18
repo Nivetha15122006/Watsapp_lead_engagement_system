@@ -1,0 +1,4325 @@
+{
+  "leads": [
+    {
+      "id": "15550199@s.whatsapp.net",
+      "name": "Alex Rivers",
+      "phone": "+15550199",
+      "score": 70,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T21:52:36.402Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T21:52:37.490Z",
+          "score": 30,
+          "reason": "Customer is reintroducing themselves with no new information or query.",
+          "intent": "greeting",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T21:53:29.576Z",
+          "score": 50,
+          "reason": "Customer is seeking guidance on choosing relevant courses, indicating interest in upskilling and a potential conversion point.",
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T21:56:08.713Z",
+          "score": 70,
+          "reason": "Customer is directly asking for the fee structure, showing intent to proceed with the course",
+          "intent": "Payment Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784325156402_8iapb",
+          "fromMe": false,
+          "text": "hi i am nivetha i am aiml student \n",
+          "timestamp": "2026-07-17T21:52:36.402Z",
+          "mediaSource": "text",
+          "mediaAnalysisFailed": false,
+          "intent": "greeting",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784325159002_wv07r",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi Nivetha, nice to meet you again! I'm your Nexera career mentor. What brings you back? Are you looking to explore courses or discuss your career goals in AI/ML? We have a range of programs that could help you enhance your skills. Would you like to book a free counseling session to discuss further?",
+          "timestamp": "2026-07-17T21:52:39.002Z"
+        },
+        {
+          "id": "msg_1784325208409_yuxvt",
+          "fromMe": false,
+          "text": "i am confused about choosing courses so suggest me courses related to my domain to strength my knowledge in this field",
+          "timestamp": "2026-07-17T21:53:28.409Z",
+          "mediaSource": "text",
+          "mediaAnalysisFailed": false,
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784325211091_h8rko",
+          "fromMe": true,
+          "text": "Hi Nivetha, I completely understand your confusion! As an AI/ML student, you have a wide range of exciting courses to choose from. At Nexera Academy, we offer specialized courses in AI/ML, Data Science, and related technologies. To strengthen your knowledge in this field, I'd recommend exploring our AI/ML certification program or Data Science course. Both are designed to enhance your skills and provide hands-on experience with industry-level projects. Would you like to book a free counseling session to discuss which course aligns best with your career goals and interests?",
+          "timestamp": "2026-07-17T21:53:31.091Z"
+        },
+        {
+          "id": "msg_1784325314927_3ht7f",
+          "fromMe": false,
+          "text": "i would like to do deep learning course so tell me about it the topics covered,duration and fee structure",
+          "timestamp": "2026-07-17T21:55:14.927Z",
+          "mediaSource": "text",
+          "mediaAnalysisFailed": false,
+          "intent": "Course Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784325320272_08qh8",
+          "fromMe": true,
+          "text": "Hi Nivetha, I'm excited that you're interested in our Deep Learning course! This course covers a wide range of topics including Introduction to Deep Learning, Convolutional Neural Networks, Recurrent Neural Networks, Transfer Learning, and Deployment of Deep Learning Models. The duration of the course is 3 months, and it includes hands-on experience with industry-level projects. As for the fee structure, I'd be happy to discuss it with you in detail during a free counseling session. Would you like to book a session to get more information and clarify any doubts you may have? Our counseling session is completely free, and it will help us understand your career goals and provide personalized guidance.",
+          "timestamp": "2026-07-17T21:55:20.272Z"
+        },
+        {
+          "id": "msg_1784325367525_ciaqv",
+          "fromMe": false,
+          "text": "just give a fee structure i dont need counselling session",
+          "timestamp": "2026-07-17T21:56:07.525Z",
+          "mediaSource": "text",
+          "mediaAnalysisFailed": false,
+          "intent": "Payment Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 20
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T21:56:08.713Z",
+      "needsHumanAttention": true,
+      "assignedTo": "Priya"
+    },
+    {
+      "id": "fake_user_test@s.whatsapp.net",
+      "name": "fake_user_test",
+      "phone": "+fake_user_test",
+      "score": 35,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:10:35.881Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:10:36.672Z",
+          "score": 35,
+          "reason": "Customer is re-asking about courses, possibly seeking more information or clarity",
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326235881_dy9xh",
+          "fromMe": false,
+          "text": "Hi, what courses do you offer?",
+          "timestamp": "2026-07-17T22:10:35.881Z",
+          "mediaSource": "text",
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 5
+        },
+        {
+          "id": "reply_1784326238184_3i3k8",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi again! At Nexera Academy, we offer a range of courses in Computer Science, including AI/ML, Data Science, Full Stack Development, Web Development, Mobile App Development, Python, and Java. Could you please tell me what specific area interests you or what are your career goals? This will help me recommend the most suitable course for you. Would you like to book a free counseling session to discuss further?",
+          "timestamp": "2026-07-17T22:10:38.184Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:10:36.672Z"
+    },
+    {
+      "id": "fake_user_394308@s.whatsapp.net",
+      "name": "fake_user_394308",
+      "phone": "+fake_user_394308",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:15.153Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:16.631Z",
+          "score": 60,
+          "reason": "Customer is ready to enroll and pay for the course immediately",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326575153_8h7js",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:15.153Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:16.630Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_252086@s.whatsapp.net",
+      "name": "fake_user_252086",
+      "phone": "+fake_user_252086",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:18.478Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:19.099Z",
+          "score": 60,
+          "reason": "Customer is ready to enroll and proceed with payment",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326578478_cpf7i",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:18.478Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:19.099Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_549911@s.whatsapp.net",
+      "name": "fake_user_549911",
+      "phone": "+fake_user_549911",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:19.716Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:20.517Z",
+          "score": 30,
+          "reason": "Customer is repeating a previously asked question, indicating a need for reassurance or confirmation.",
+          "intent": "greeting",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326579716_xbw3t",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:19.716Z",
+          "mediaSource": "text",
+          "intent": "greeting",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326582021_9qbeb",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. You had asked this earlier, and I'd be happy to confirm again - we provide both online live classes and offline classroom training, depending on the selected course. Would you like to know more about our courses or book a free counseling session to discuss your goals and find the best fit?",
+          "timestamp": "2026-07-17T22:16:22.021Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:20.517Z"
+    },
+    {
+      "id": "fake_user_949859@s.whatsapp.net",
+      "name": "fake_user_949859",
+      "phone": "+fake_user_949859",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:21.242Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:21.893Z",
+          "score": 30,
+          "reason": "Customer is reasking about placement assistance, indicating ongoing interest but lack of new information",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326581242_w7sjy",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:21.242Z",
+          "mediaSource": "text",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326583402_rcwyq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. Yes, we do provide placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring. I see you're interested in this aspect, which is great! To discuss your goals and how our courses can help you achieve them, would you like to book a free counseling session?",
+          "timestamp": "2026-07-17T22:16:23.402Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:21.893Z"
+    },
+    {
+      "id": "fake_user_272408@s.whatsapp.net",
+      "name": "fake_user_272408",
+      "phone": "+fake_user_272408",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:21.933Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:22.540Z",
+          "score": 60,
+          "reason": "Customer expressed readiness to enroll and pay for the course immediately",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326581933_rijia",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:21.933Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:22.540Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_90630@s.whatsapp.net",
+      "name": "fake_user_90630",
+      "phone": "+fake_user_90630",
+      "score": 35,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:21.810Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:22.666Z",
+          "score": 35,
+          "reason": "Customer is inquiring about courses, showing interest but not expressing immediate intent to enroll",
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326581810_s8f0v",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:21.810Z",
+          "mediaSource": "text",
+          "intent": "Course Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 5
+        },
+        {
+          "id": "reply_1784326584186_xaear",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHello again! I'm your Nexera career mentor. We have a variety of courses suitable for AI and ML beginners. Our most popular ones include the AI/ML Certification Course and the Data Science with Python Course. Both cover the fundamentals and gradually move to advanced topics. We also offer a free counseling session to discuss your goals and recommend the best learning path for you. Would you like to book a session and explore our courses in more detail?",
+          "timestamp": "2026-07-17T22:16:24.186Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:22.666Z"
+    },
+    {
+      "id": "fake_user_620977@s.whatsapp.net",
+      "name": "fake_user_620977",
+      "phone": "+fake_user_620977",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:23.435Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:24.025Z",
+          "score": 30,
+          "reason": "Customer is re-asking about placement assistance, indicating some interest but not showing high intent.",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326583435_0pak9",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:23.435Z",
+          "mediaSource": "text",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326585535_3j36z",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. Yes, we provide placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring. Our placement assistance is designed to help you succeed in your career. To know more about how our placement assistance can help you, I'd be happy to schedule a free counseling session for you. Would you like that?",
+          "timestamp": "2026-07-17T22:16:25.535Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:24.025Z"
+    },
+    {
+      "id": "fake_user_290110@s.whatsapp.net",
+      "name": "fake_user_290110",
+      "phone": "+fake_user_290110",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:25.144Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:25.956Z",
+          "score": 30,
+          "reason": "The customer is repeating a previous question, possibly seeking clarification or confirmation.",
+          "intent": "Course Duration Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326585144_thjk4",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:25.144Z",
+          "mediaSource": "text",
+          "intent": "Course Duration Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326587471_v6gqb",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, you had asked about the duration of the Python Programming course earlier. To reiterate, our course durations vary from 2 to 6 months depending on the learning path. For the Python course specifically, it's typically around 3 months. However, I'd be happy to give you a more detailed overview and discuss how it aligns with your goals. Would you like to book a free counseling session to explore further?",
+          "timestamp": "2026-07-17T22:16:27.471Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:25.956Z"
+    },
+    {
+      "id": "fake_user_288839@s.whatsapp.net",
+      "name": "fake_user_288839",
+      "phone": "+fake_user_288839",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:26.574Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:27.200Z",
+          "score": 60,
+          "reason": "The customer is expressing readiness to enroll and pay for the course immediately",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326586574_0rq3o",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:26.574Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:27.200Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_101702@s.whatsapp.net",
+      "name": "fake_user_101702",
+      "phone": "+fake_user_101702",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:26.546Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:27.310Z",
+          "score": 50,
+          "reason": "The customer is inquiring about courses for AI and ML, showing interest in learning",
+          "intent": "Course Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326586546_tyqxu",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:26.546Z",
+          "mediaSource": "text",
+          "intent": "Course Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326588817_55iwg",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHello again! I'm your Nexera career mentor. We have a variety of courses suitable for AI and ML beginners. Our most popular ones include Foundations of AI and ML, Python for Data Science, and Machine Learning with Python. I'd love to help you find the perfect course based on your goals. Would you like to book a free counseling session to discuss your options and create a personalized learning path?",
+          "timestamp": "2026-07-17T22:16:28.817Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:27.310Z"
+    },
+    {
+      "id": "fake_user_698184@s.whatsapp.net",
+      "name": "fake_user_698184",
+      "phone": "+fake_user_698184",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:26.915Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:27.862Z",
+          "score": 30,
+          "reason": "Customer is repeating a previously asked question, indicating they might need reassurance or didn't receive a satisfactory answer earlier.",
+          "intent": "Course Logistics Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326586915_rv6bl",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:26.915Z",
+          "mediaSource": "text",
+          "intent": "Course Logistics Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326589371_u2esn",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. To confirm, we provide both online live classes and offline classroom training, depending on the selected course. I'd be happy to help you choose the best option for your needs. Would you like to book a free counseling session to discuss further?",
+          "timestamp": "2026-07-17T22:16:29.371Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:27.862Z"
+    },
+    {
+      "id": "fake_user_806744@s.whatsapp.net",
+      "name": "fake_user_806744",
+      "phone": "+fake_user_806744",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:27.275Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:28.058Z",
+          "score": 50,
+          "reason": "Customer is showing interest in AI and ML courses, which aligns with our business objective.",
+          "intent": "demo request",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326587275_r6n1w",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:27.275Z",
+          "mediaSource": "text",
+          "intent": "demo request",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326589565_t8hr4",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHello again! I'm your Nexera career mentor. I'd be happy to help you with AI and ML courses. We have a comprehensive program that starts from the basics and takes you through advanced topics. Our AI/ML course covers machine learning algorithms, deep learning, and natural language processing. You'll also get to work on real-time projects to gain practical experience. Would you like to book a free counseling session to discuss your goals and the best learning path for you?",
+          "timestamp": "2026-07-17T22:16:29.565Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:28.058Z"
+    },
+    {
+      "id": "fake_user_348099@s.whatsapp.net",
+      "name": "fake_user_348099",
+      "phone": "+fake_user_348099",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:28.475Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:28.597Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326588475_oback",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:28.475Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326590103_lvwnq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:30.104Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:28.597Z"
+    },
+    {
+      "id": "fake_user_961951@s.whatsapp.net",
+      "name": "fake_user_961951",
+      "phone": "+fake_user_961951",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:29.437Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:29.527Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326589437_h7jji",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:29.437Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326591039_gf2oi",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:31.039Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:29.527Z"
+    },
+    {
+      "id": "fake_user_420728@s.whatsapp.net",
+      "name": "fake_user_420728",
+      "phone": "+fake_user_420728",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:30.443Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:30.541Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326590443_zu4r5",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:30.443Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326592056_20hby",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:32.056Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:30.541Z"
+    },
+    {
+      "id": "fake_user_564141@s.whatsapp.net",
+      "name": "fake_user_564141",
+      "phone": "+fake_user_564141",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:30.807Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:30.902Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326590807_69piz",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:30.807Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326592420_covqe",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:32.420Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:30.902Z"
+    },
+    {
+      "id": "fake_user_840133@s.whatsapp.net",
+      "name": "fake_user_840133",
+      "phone": "+fake_user_840133",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:31.207Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:31.320Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326591207_l9cqa",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:31.207Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326592837_lnkso",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:32.837Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:31.320Z"
+    },
+    {
+      "id": "fake_user_198371@s.whatsapp.net",
+      "name": "fake_user_198371",
+      "phone": "+fake_user_198371",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:31.693Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:31.790Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326591693_iel4e",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:31.693Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326593302_si0qy",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:33.302Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:31.790Z"
+    },
+    {
+      "id": "fake_user_137871@s.whatsapp.net",
+      "name": "fake_user_137871",
+      "phone": "+fake_user_137871",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:31.811Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:31.892Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326591811_le6pb",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:31.811Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326593405_8y4vk",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:33.405Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:31.892Z"
+    },
+    {
+      "id": "fake_user_357092@s.whatsapp.net",
+      "name": "fake_user_357092",
+      "phone": "+fake_user_357092",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:33.555Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:33.796Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326593555_2sms4",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:33.555Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:33.796Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_888210@s.whatsapp.net",
+      "name": "fake_user_888210",
+      "phone": "+fake_user_888210",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:33.500Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:34.120Z",
+          "score": 30,
+          "reason": "Customer is repeating a previously asked question, indicating no change in intent or interest.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326593500_1h0kh",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:33.500Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326595638_l5ewg",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. We've discussed this before, but to reiterate, we provide both online live classes and offline classroom training, depending on the selected course. Would you like to know more about our courses or book a free counseling session to discuss your goals?",
+          "timestamp": "2026-07-17T22:16:35.638Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:34.120Z"
+    },
+    {
+      "id": "fake_user_559061@s.whatsapp.net",
+      "name": "fake_user_559061",
+      "phone": "+fake_user_559061",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:34.641Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:34.773Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326594641_bmn0l",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:34.641Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326596288_fmngq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:36.288Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:34.773Z"
+    },
+    {
+      "id": "fake_user_458126@s.whatsapp.net",
+      "name": "fake_user_458126",
+      "phone": "+fake_user_458126",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:34.732Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:34.823Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326594732_x61tw",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:34.732Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326596339_03wyp",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:36.339Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:34.823Z"
+    },
+    {
+      "id": "fake_user_569686@s.whatsapp.net",
+      "name": "fake_user_569686",
+      "phone": "+fake_user_569686",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:35.143Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:35.253Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326595143_s0edp",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:35.143Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326596772_bhwp2",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:36.772Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:35.253Z"
+    },
+    {
+      "id": "fake_user_10839@s.whatsapp.net",
+      "name": "fake_user_10839",
+      "phone": "+fake_user_10839",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:35.162Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:35.259Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326595162_3gsan",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:35.162Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326596776_0buy0",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:36.776Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:35.259Z"
+    },
+    {
+      "id": "fake_user_566414@s.whatsapp.net",
+      "name": "fake_user_566414",
+      "phone": "+fake_user_566414",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:35.460Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:35.580Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326595460_vrg1g",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:35.460Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326597086_itob4",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:37.086Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:35.580Z"
+    },
+    {
+      "id": "fake_user_882876@s.whatsapp.net",
+      "name": "fake_user_882876",
+      "phone": "+fake_user_882876",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:35.842Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:35.950Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326595842_jsusz",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:35.842Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326597456_7fvov",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:37.456Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:35.950Z"
+    },
+    {
+      "id": "fake_user_663725@s.whatsapp.net",
+      "name": "fake_user_663725",
+      "phone": "+fake_user_663725",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:37.035Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:37.151Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326597035_7gb62",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:37.035Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326598657_bz9zg",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:38.657Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:37.151Z"
+    },
+    {
+      "id": "fake_user_785512@s.whatsapp.net",
+      "name": "fake_user_785512",
+      "phone": "+fake_user_785512",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:38.287Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:38.385Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326598287_d4n90",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:38.287Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326599904_nm6hj",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:39.904Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:38.385Z"
+    },
+    {
+      "id": "fake_user_884427@s.whatsapp.net",
+      "name": "fake_user_884427",
+      "phone": "+fake_user_884427",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:38.482Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:38.585Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326598482_oi0ja",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:38.482Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326600102_4ghnn",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:40.102Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:38.585Z"
+    },
+    {
+      "id": "fake_user_336903@s.whatsapp.net",
+      "name": "fake_user_336903",
+      "phone": "+fake_user_336903",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:38.593Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:38.688Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326598593_miip0",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:38.593Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:38.688Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_183455@s.whatsapp.net",
+      "name": "fake_user_183455",
+      "phone": "+fake_user_183455",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:38.787Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:38.872Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326598787_16ybf",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:38.787Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326600387_c0hop",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:40.387Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:38.872Z"
+    },
+    {
+      "id": "fake_user_861706@s.whatsapp.net",
+      "name": "fake_user_861706",
+      "phone": "+fake_user_861706",
+      "score": 35,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:38.278Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:39.070Z",
+          "score": 35,
+          "reason": "The customer is re-asking about course duration, indicating they are still considering their options.",
+          "intent": "Course Detail Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326598278_uf9kg",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:38.278Z",
+          "mediaSource": "text",
+          "intent": "Course Detail Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 5
+        },
+        {
+          "id": "reply_1784326600588_m7q7w",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi again, I see you're interested in the Python Programming course. To answer your question again, the course duration varies from 2 to 6 months, depending on the learning path. Would you like to know more about the course syllabus or perhaps book a free counseling session to discuss your goals and how our courses can help you achieve them?",
+          "timestamp": "2026-07-17T22:16:40.588Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:39.070Z"
+    },
+    {
+      "id": "fake_user_651580@s.whatsapp.net",
+      "name": "fake_user_651580",
+      "phone": "+fake_user_651580",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:39.312Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:39.430Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326599312_c5how",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:39.312Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326600937_zj5he",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:40.937Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:39.430Z"
+    },
+    {
+      "id": "fake_user_651243@s.whatsapp.net",
+      "name": "fake_user_651243",
+      "phone": "+fake_user_651243",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:39.958Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:40.046Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326599958_xcpbi",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:39.958Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326601554_wiq77",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:41.554Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:40.046Z"
+    },
+    {
+      "id": "fake_user_990170@s.whatsapp.net",
+      "name": "fake_user_990170",
+      "phone": "+fake_user_990170",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:40.443Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:40.551Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326600443_c8jxs",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:40.443Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326602057_pvizm",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:42.057Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:40.551Z"
+    },
+    {
+      "id": "fake_user_834318@s.whatsapp.net",
+      "name": "fake_user_834318",
+      "phone": "+fake_user_834318",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:40.944Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:41.062Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326600944_7pb90",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:40.944Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326602568_992lf",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:42.568Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:41.062Z"
+    },
+    {
+      "id": "fake_user_202453@s.whatsapp.net",
+      "name": "fake_user_202453",
+      "phone": "+fake_user_202453",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:41.026Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:41.127Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326601026_4l32h",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:41.026Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326602638_0mh2x",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:42.638Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:41.127Z"
+    },
+    {
+      "id": "fake_user_946294@s.whatsapp.net",
+      "name": "fake_user_946294",
+      "phone": "+fake_user_946294",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:41.169Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:41.266Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326601169_aooos",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:41.169Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326602772_6khod",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:42.772Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:41.266Z"
+    },
+    {
+      "id": "fake_user_823164@s.whatsapp.net",
+      "name": "fake_user_823164",
+      "phone": "+fake_user_823164",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:41.810Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:41.934Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326601810_nckja",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:41.810Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326603440_di4rc",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:43.440Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:41.934Z"
+    },
+    {
+      "id": "fake_user_569960@s.whatsapp.net",
+      "name": "fake_user_569960",
+      "phone": "+fake_user_569960",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:42.460Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:42.599Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326602460_4s3st",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:42.460Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326604121_6l9me",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:44.121Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:42.599Z"
+    },
+    {
+      "id": "fake_user_954444@s.whatsapp.net",
+      "name": "fake_user_954444",
+      "phone": "+fake_user_954444",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.005Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.091Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603005_t8oy4",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:43.005Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326604602_56es7",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:44.602Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:43.091Z"
+    },
+    {
+      "id": "fake_user_49048@s.whatsapp.net",
+      "name": "fake_user_49048",
+      "phone": "+fake_user_49048",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.024Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.108Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603024_r4asp",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:43.024Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326604618_jnui6",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:44.618Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:43.108Z"
+    },
+    {
+      "id": "fake_user_477474@s.whatsapp.net",
+      "name": "fake_user_477474",
+      "phone": "+fake_user_477474",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.312Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.403Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603312_3frp4",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:43.312Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326604921_b069s",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:44.922Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:43.403Z"
+    },
+    {
+      "id": "fake_user_199250@s.whatsapp.net",
+      "name": "fake_user_199250",
+      "phone": "+fake_user_199250",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.389Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.482Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603389_sqgv4",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:43.389Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:43.482Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_792261@s.whatsapp.net",
+      "name": "fake_user_792261",
+      "phone": "+fake_user_792261",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.563Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.654Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603563_h018z",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:43.563Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326605172_z2zr4",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:45.172Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:43.654Z"
+    },
+    {
+      "id": "fake_user_371171@s.whatsapp.net",
+      "name": "fake_user_371171",
+      "phone": "+fake_user_371171",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:43.622Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:43.705Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326603622_muiwn",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:43.622Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326605224_dwtv1",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:45.224Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:43.705Z"
+    },
+    {
+      "id": "fake_user_778444@s.whatsapp.net",
+      "name": "fake_user_778444",
+      "phone": "+fake_user_778444",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:45.143Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:45.233Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326605143_h4jux",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:45.143Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326606744_n9l01",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:46.744Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:45.233Z"
+    },
+    {
+      "id": "fake_user_96325@s.whatsapp.net",
+      "name": "fake_user_96325",
+      "phone": "+fake_user_96325",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:44.740Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:45.342Z",
+          "score": 30,
+          "reason": "Customer is re-asking about placement assistance and mock interviews, showing continued interest in our services",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326604740_9u7iq",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:44.740Z",
+          "mediaSource": "text",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326606858_mxep6",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes, we provide placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring. I'm the AI counselor here at Nexera, and I'd be happy to explain more about how our courses can help you achieve your career goals. Would you like to book a free counseling session to discuss further?",
+          "timestamp": "2026-07-17T22:16:46.858Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:45.342Z"
+    },
+    {
+      "id": "fake_user_510310@s.whatsapp.net",
+      "name": "fake_user_510310",
+      "phone": "+fake_user_510310",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:45.293Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:45.372Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326605293_yndmt",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:45.293Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326606887_j794c",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:46.888Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:45.372Z"
+    },
+    {
+      "id": "fake_user_335664@s.whatsapp.net",
+      "name": "fake_user_335664",
+      "phone": "+fake_user_335664",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:45.437Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:45.523Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326605437_3ex6z",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:45.437Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:45.523Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_670922@s.whatsapp.net",
+      "name": "fake_user_670922",
+      "phone": "+fake_user_670922",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.005Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.131Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606005_5198i",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:46.005Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:46.131Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_174020@s.whatsapp.net",
+      "name": "fake_user_174020",
+      "phone": "+fake_user_174020",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.289Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.404Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606289_s4mgy",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:46.289Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326607921_6vpmt",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:47.921Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:46.404Z"
+    },
+    {
+      "id": "fake_user_643893@s.whatsapp.net",
+      "name": "fake_user_643893",
+      "phone": "+fake_user_643893",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.344Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.422Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606344_txqq7",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:46.344Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326607928_xpm89",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:47.928Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:46.422Z"
+    },
+    {
+      "id": "fake_user_504026@s.whatsapp.net",
+      "name": "fake_user_504026",
+      "phone": "+fake_user_504026",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.540Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.642Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606540_bnkr6",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:46.540Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326608147_ekh9z",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:48.147Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:46.642Z"
+    },
+    {
+      "id": "fake_user_553967@s.whatsapp.net",
+      "name": "fake_user_553967",
+      "phone": "+fake_user_553967",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.647Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.750Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606647_e4u3y",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:46.647Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:46.750Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_390297@s.whatsapp.net",
+      "name": "fake_user_390297",
+      "phone": "+fake_user_390297",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.696Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.788Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606696_2qn8t",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:46.696Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326608304_fm1js",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:48.304Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:46.788Z"
+    },
+    {
+      "id": "fake_user_403607@s.whatsapp.net",
+      "name": "fake_user_403607",
+      "phone": "+fake_user_403607",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:46.741Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:46.956Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326606741_883jh",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:46.741Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326608467_16zh8",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:48.467Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:46.956Z"
+    },
+    {
+      "id": "fake_user_181078@s.whatsapp.net",
+      "name": "fake_user_181078",
+      "phone": "+fake_user_181078",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:47.289Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:47.413Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326607289_qq9o3",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:47.289Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326608921_hq517",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:48.921Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:47.413Z"
+    },
+    {
+      "id": "fake_user_641062@s.whatsapp.net",
+      "name": "fake_user_641062",
+      "phone": "+fake_user_641062",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:47.347Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:47.429Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326607347_5rcg3",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:47.347Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:47.429Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_73969@s.whatsapp.net",
+      "name": "fake_user_73969",
+      "phone": "+fake_user_73969",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:47.351Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:47.439Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326607351_p4k5n",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:47.351Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326608956_giwjl",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:48.956Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:47.439Z"
+    },
+    {
+      "id": "fake_user_852216@s.whatsapp.net",
+      "name": "fake_user_852216",
+      "phone": "+fake_user_852216",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:48.144Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:48.251Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326608144_7jldd",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:48.144Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326609773_vaz06",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:49.773Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:48.251Z"
+    },
+    {
+      "id": "fake_user_90514@s.whatsapp.net",
+      "name": "fake_user_90514",
+      "phone": "+fake_user_90514",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:49.174Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:49.323Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326609174_n7f3a",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:49.174Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326610839_8wmen",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:50.839Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:49.323Z"
+    },
+    {
+      "id": "fake_user_690508@s.whatsapp.net",
+      "name": "fake_user_690508",
+      "phone": "+fake_user_690508",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:49.644Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:49.872Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326609644_jyoxb",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:49.644Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:49.872Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_285208@s.whatsapp.net",
+      "name": "fake_user_285208",
+      "phone": "+fake_user_285208",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:49.770Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:49.920Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326609770_2oirc",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:49.770Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326611437_z7j1c",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:51.437Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:49.920Z"
+    },
+    {
+      "id": "fake_user_628237@s.whatsapp.net",
+      "name": "fake_user_628237",
+      "phone": "+fake_user_628237",
+      "score": 30,
+      "status": "cold",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:49.600Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.312Z",
+          "score": 30,
+          "reason": "Customer is reasking about placement assistance, indicating some interest but no new information is being sought.",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326609600_uwavo",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:49.600Z",
+          "mediaSource": "text",
+          "intent": "Pricing Query",
+          "sentiment": "Neutral",
+          "scoreImpact": 0
+        },
+        {
+          "id": "reply_1784326611821_j8wlq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nHi, I'm your Nexera career mentor. Yes, we provide placement assistance, including resume preparation, mock interviews, aptitude training, and career mentoring. This support is part of our commitment to helping you achieve your career goals. Would you like to explore which of our courses, such as AI/ML, Data Science, or Full Stack Development, could be the best fit for you and include these benefits? I'd be happy to help you book a free counseling session to discuss further.",
+          "timestamp": "2026-07-17T22:16:51.821Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.312Z"
+    },
+    {
+      "id": "fake_user_589506@s.whatsapp.net",
+      "name": "fake_user_589506",
+      "phone": "+fake_user_589506",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.358Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.448Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610358_poiv3",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:50.358Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326611961_g04se",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:51.961Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.448Z"
+    },
+    {
+      "id": "fake_user_961751@s.whatsapp.net",
+      "name": "fake_user_961751",
+      "phone": "+fake_user_961751",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.486Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.584Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610486_lk8ul",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:50.486Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326612103_s7r5e",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:52.103Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.584Z"
+    },
+    {
+      "id": "fake_user_786298@s.whatsapp.net",
+      "name": "fake_user_786298",
+      "phone": "+fake_user_786298",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.792Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.881Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610792_ndrim",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:50.792Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612388_8dkrq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:52.388Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.881Z"
+    },
+    {
+      "id": "fake_user_197111@s.whatsapp.net",
+      "name": "fake_user_197111",
+      "phone": "+fake_user_197111",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.853Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.954Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610853_1e68g",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:50.853Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612473_6z2dj",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:52.473Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.954Z"
+    },
+    {
+      "id": "fake_user_799713@s.whatsapp.net",
+      "name": "fake_user_799713",
+      "phone": "+fake_user_799713",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.891Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:50.979Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610891_gghwi",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:50.891Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612488_4hcng",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:52.488Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:50.979Z"
+    },
+    {
+      "id": "fake_user_12544@s.whatsapp.net",
+      "name": "fake_user_12544",
+      "phone": "+fake_user_12544",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:50.973Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.070Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326610973_rgfu6",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:50.973Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612576_xoocr",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:52.576Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.070Z"
+    },
+    {
+      "id": "fake_user_22194@s.whatsapp.net",
+      "name": "fake_user_22194",
+      "phone": "+fake_user_22194",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.066Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.168Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611066_sawp2",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:51.066Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612687_mvrr4",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:52.687Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.168Z"
+    },
+    {
+      "id": "fake_user_74433@s.whatsapp.net",
+      "name": "fake_user_74433",
+      "phone": "+fake_user_74433",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.144Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.284Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611144_3r99q",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:51.144Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612792_kvece",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:52.792Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.284Z"
+    },
+    {
+      "id": "fake_user_467290@s.whatsapp.net",
+      "name": "fake_user_467290",
+      "phone": "+fake_user_467290",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.188Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.290Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611188_1398c",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:51.188Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326612797_icn1r",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:52.797Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.290Z"
+    },
+    {
+      "id": "fake_user_185641@s.whatsapp.net",
+      "name": "fake_user_185641",
+      "phone": "+fake_user_185641",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.407Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.503Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611407_5e7tj",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:51.407Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326613021_f6cai",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:53.021Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.503Z"
+    },
+    {
+      "id": "fake_user_612853@s.whatsapp.net",
+      "name": "fake_user_612853",
+      "phone": "+fake_user_612853",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.522Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.625Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611522_pg9pt",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:51.522Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326613137_ga1y5",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:53.137Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.624Z"
+    },
+    {
+      "id": "fake_user_44028@s.whatsapp.net",
+      "name": "fake_user_44028",
+      "phone": "+fake_user_44028",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:51.782Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:51.906Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326611782_ql7tz",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:51.782Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326613423_t1waq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:53.423Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:51.906Z"
+    },
+    {
+      "id": "fake_user_896105@s.whatsapp.net",
+      "name": "fake_user_896105",
+      "phone": "+fake_user_896105",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:52.649Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:52.787Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326612649_a3zaz",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:52.649Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326614304_xnvpo",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:54.304Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:52.787Z"
+    },
+    {
+      "id": "fake_user_206033@s.whatsapp.net",
+      "name": "fake_user_206033",
+      "phone": "+fake_user_206033",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:52.774Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:52.870Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326612774_f6kc1",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:52.774Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326614389_aepos",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:54.389Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:52.870Z"
+    },
+    {
+      "id": "fake_user_497677@s.whatsapp.net",
+      "name": "fake_user_497677",
+      "phone": "+fake_user_497677",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:53.094Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:53.215Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326613094_e5qv7",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:53.094Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326614723_gwv6k",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:54.723Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:53.215Z"
+    },
+    {
+      "id": "fake_user_447626@s.whatsapp.net",
+      "name": "fake_user_447626",
+      "phone": "+fake_user_447626",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:53.243Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:53.347Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326613243_6f54p",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:53.243Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326614857_xrt3s",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:54.857Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:53.347Z"
+    },
+    {
+      "id": "fake_user_307866@s.whatsapp.net",
+      "name": "fake_user_307866",
+      "phone": "+fake_user_307866",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:53.467Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:53.563Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326613467_1r5xb",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:53.467Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326615071_81yet",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:55.071Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:53.563Z"
+    },
+    {
+      "id": "fake_user_167202@s.whatsapp.net",
+      "name": "fake_user_167202",
+      "phone": "+fake_user_167202",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.095Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.200Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614095_wmdku",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:54.095Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:54.200Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_239600@s.whatsapp.net",
+      "name": "fake_user_239600",
+      "phone": "+fake_user_239600",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.101Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.207Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614101_lw05q",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:54.101Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326615724_o42tq",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:55.724Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.207Z"
+    },
+    {
+      "id": "fake_user_417824@s.whatsapp.net",
+      "name": "fake_user_417824",
+      "phone": "+fake_user_417824",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.243Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.333Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614243_jtouo",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:54.243Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326615839_otvig",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:55.839Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.333Z"
+    },
+    {
+      "id": "fake_user_581643@s.whatsapp.net",
+      "name": "fake_user_581643",
+      "phone": "+fake_user_581643",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.143Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.414Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614143_bb6m0",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:54.143Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326615922_9ugrl",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:55.922Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.414Z"
+    },
+    {
+      "id": "fake_user_326424@s.whatsapp.net",
+      "name": "fake_user_326424",
+      "phone": "+fake_user_326424",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.346Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.434Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614346_yk472",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:54.346Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326615957_72mlj",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:55.957Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.434Z"
+    },
+    {
+      "id": "fake_user_634854@s.whatsapp.net",
+      "name": "fake_user_634854",
+      "phone": "+fake_user_634854",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.582Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.671Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614582_uj4cp",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:54.582Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326616188_nqb95",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:56.188Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.671Z"
+    },
+    {
+      "id": "fake_user_913890@s.whatsapp.net",
+      "name": "fake_user_913890",
+      "phone": "+fake_user_913890",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.774Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.883Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614774_9mpxz",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:54.774Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:54.883Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_54876@s.whatsapp.net",
+      "name": "fake_user_54876",
+      "phone": "+fake_user_54876",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.781Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.889Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614781_uplan",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:54.781Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326616405_65lxh",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:56.405Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.889Z"
+    },
+    {
+      "id": "fake_user_755390@s.whatsapp.net",
+      "name": "fake_user_755390",
+      "phone": "+fake_user_755390",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:54.827Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:54.914Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326614827_7b4ij",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:54.827Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326616421_hnk6u",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:56.421Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:54.914Z"
+    },
+    {
+      "id": "fake_user_845756@s.whatsapp.net",
+      "name": "fake_user_845756",
+      "phone": "+fake_user_845756",
+      "score": 50,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.135Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.253Z",
+          "score": 50,
+          "reason": "Customer is asking about placement assistance or job guidance.",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615135_br9f0",
+          "fromMe": false,
+          "text": "Do you provide placement assistance or mock interviews?",
+          "timestamp": "2026-07-17T22:16:55.135Z",
+          "mediaSource": "text",
+          "intent": "Placement Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 20
+        },
+        {
+          "id": "reply_1784326616772_t4i9y",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nYes! We provide complete placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring to help our students land job opportunities. Would you like to book a free career mapping call with our counselor to check out our placement partners?",
+          "timestamp": "2026-07-17T22:16:56.772Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:55.253Z"
+    },
+    {
+      "id": "fake_user_77751@s.whatsapp.net",
+      "name": "fake_user_77751",
+      "phone": "+fake_user_77751",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.357Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.444Z",
+          "score": 40,
+          "reason": "Customer is asking if beginners can join.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615358_bkf3q",
+          "fromMe": false,
+          "text": "Hi, can you suggest courses for an AI and ML beginner?",
+          "timestamp": "2026-07-17T22:16:55.358Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326616955_4r07h",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nAbsolutely! All our learning tracks start directly from the programming fundamentals and move step-by-step into advanced concepts. You do not need any prior coding background to join. What domain are you interested in starting with?",
+          "timestamp": "2026-07-17T22:16:56.955Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:55.444Z"
+    },
+    {
+      "id": "fake_user_271386@s.whatsapp.net",
+      "name": "fake_user_271386",
+      "phone": "+fake_user_271386",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.388Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.484Z",
+          "score": 40,
+          "reason": "Customer is asking about course duration.",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615388_td2aw",
+          "fromMe": false,
+          "text": "What is the duration of the Python Programming course?",
+          "timestamp": "2026-07-17T22:16:55.388Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326617004_ea6yp",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nThe course duration varies from 2 to 6 months depending on the specific learning path you select. All paths are flexible and designed for both college students and working professionals. Which learning path are you looking to join?",
+          "timestamp": "2026-07-17T22:16:57.004Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:55.484Z"
+    },
+    {
+      "id": "fake_user_508488@s.whatsapp.net",
+      "name": "fake_user_508488",
+      "phone": "+fake_user_508488",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.419Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.499Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615419_1wp54",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:55.419Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:55.499Z",
+      "needsHumanAttention": true
+    },
+    {
+      "id": "fake_user_582246@s.whatsapp.net",
+      "name": "fake_user_582246",
+      "phone": "+fake_user_582246",
+      "score": 40,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.440Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.652Z",
+          "score": 40,
+          "reason": "Customer is asking about class modes (online vs offline).",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615440_uohqv",
+          "fromMe": false,
+          "text": "Are classes held online or offline?",
+          "timestamp": "2026-07-17T22:16:55.440Z",
+          "mediaSource": "text",
+          "intent": "General Inquiry",
+          "sentiment": "Neutral",
+          "scoreImpact": 10
+        },
+        {
+          "id": "reply_1784326617171_gqpch",
+          "fromMe": true,
+          "text": "[Automated Assistant] This is an AI-powered assistant for Nexera Academy. Reply STOP anytime to opt out.\n\nWe provide both online live interactive classes and offline classroom training, depending on the course you select. This ensures you can learn at your own convenience. Would you prefer online or offline classes?",
+          "timestamp": "2026-07-17T22:16:57.171Z"
+        }
+      ],
+      "autoReplyEnabled": true,
+      "lastInteraction": "2026-07-17T22:16:55.652Z"
+    },
+    {
+      "id": "fake_user_645570@s.whatsapp.net",
+      "name": "fake_user_645570",
+      "phone": "+fake_user_645570",
+      "score": 60,
+      "status": "warming",
+      "scoreHistory": [
+        {
+          "timestamp": "2026-07-17T22:16:55.649Z",
+          "score": 30,
+          "reason": "System initialization.",
+          "intent": "New Contact",
+          "sentiment": "Neutral"
+        },
+        {
+          "timestamp": "2026-07-17T22:16:55.743Z",
+          "score": 60,
+          "reason": "Customer is willing to take the course and ready for payment/enrollment.",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg_1784326615649_caoa6",
+          "fromMe": false,
+          "text": "I am willing to take the course and enroll immediately!",
+          "timestamp": "2026-07-17T22:16:55.649Z",
+          "mediaSource": "text",
+          "intent": "Payment Inquiry",
+          "sentiment": "Positive",
+          "scoreImpact": 30
+        }
+      ],
+      "autoReplyEnabled": false,
+      "lastInteraction": "2026-07-17T22:16:55.743Z",
+      "needsHumanAttention": true
+    }
+  ],
+  "businessSettings": {
+    "companyName": "Nexera Academy",
+    "industry": "Computer Science Education & Career Counseling",
+    "objective": "Act as an AI Career Counselor: understand student goals (Placement, Internship, Higher Studies, Skill Development, Career Switch), recommend suitable courses (AI/ML, Data Science, Full Stack, Web Dev, Mobile, Python, Java), suggest learning paths, answer FAQs, collect background details (experience level, target start date), and encourage booking a free counseling session.",
+    "faqs": [
+      {
+        "question": "Do you provide placement assistance?",
+        "answer": "Yes. We provide placement guidance, resume preparation, mock interviews, aptitude training, and career mentoring."
+      },
+      {
+        "question": "Will I receive a certificate?",
+        "answer": "Yes. Students receive a course completion certificate after successfully completing the program."
+      },
+      {
+        "question": "Are classes online or offline?",
+        "answer": "We provide both online live classes and offline classroom training depending on the selected course."
+      },
+      {
+        "question": "Do you provide internships?",
+        "answer": "Yes. Selected students receive internship opportunities based on performance and course completion."
+      },
+      {
+        "question": "How long are the courses?",
+        "answer": "Course duration varies from 2 to 6 months depending on the learning path."
+      },
+      {
+        "question": "Can beginners join?",
+        "answer": "Yes. Our courses start from fundamentals and gradually move to advanced topics."
+      },
+      {
+        "question": "Do you provide real-time projects?",
+        "answer": "Yes. Every student works on industry-level projects to gain practical experience."
+      }
+    ],
+    "autoSendEnabled": true,
+    "avgOrderValue": 9999,
+    "defaultLanguage": "Auto"
+  },
+  "pendingReplies": []
+}
